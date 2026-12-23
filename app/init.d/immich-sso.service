@@ -1,0 +1,22 @@
+[Unit]
+Description=Immich Photo Hub
+After=network.target
+
+[Service]
+Type=simple
+User=immich-sso
+Group=immich-sso
+ExecStart=/usr/local/immich-sso/bin/immich-sso
+Environment=DATA_DIR=/usr/local/immich-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/immich-sso/data /usr/local/immich-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
