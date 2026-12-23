@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: Immich 的 TOS 认证网关、访问审计与 webhook 事件入口；把资产/分享/相册/用户/备份事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: Immich 的 TOS 认证网关、访问审计与 webhook 事件入口；把资产/分享/相册/用户/备份事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: Immich 的 TOS 认证网关、访问审计与 webhook 事件入口；把资产/分享/相册/用户/备份事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: Immich 的 TOS 认证网关、访问审计与 webhook 事件入口；把资产/分享/相册/用户/备份事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Immich Photo Hub"
+auth = "Awa"
+descript = "Immich Photo Hub: TOS-authenticated gateway, access audit and webhook event bridge for Immich. Normalizes asset, sharing, album, user and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/immich-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
